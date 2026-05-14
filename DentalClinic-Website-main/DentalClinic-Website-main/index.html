@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>Techno Dental Care</title>
+
+   <!-- Font Awesome -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+   <!-- Bootstrap -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.1/css/bootstrap.min.css">
+
+   <style>
+
+:root{
+   --main:#00b894;
+   --dark:#0f172a;
+   --light:#f8fafc;
+   --white:#ffffff;
+   --text:#475569;
+   --yellow:#facc15;
+}
+
+*{
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+   font-family:Arial, Helvetica, sans-serif;
+   transition:0.3s;
+}
+
+body{
+   background:var(--light);
+   color:var(--text);
+}
+
+section{
+   padding:100px 0;
+}
+
+/* HEADER */
+
+.header{
+   background:var(--dark);
+   padding:20px 0;
+   position:fixed;
+   top:0;
+   left:0;
+   width:100%;
+   z-index:1000;
+}
+
+.logo{
+   color:var(--white)!important;
+   font-size:2rem;
+   font-weight:bold;
+   text-decoration:none;
+}
+
+.logo span{
+   color:var(--main);
+}
+
+.nav a{
+   color:var(--white)!important;
+   margin:0 12px;
+   text-decoration:none;
+   font-weight:500;
+}
+
+.nav a:hover{
+   color:var(--main)!important;
+}
+
+/* BUTTON */
+
+.link-btn{
+   display:inline-block;
+   padding:12px 30px;
+   background:var(--main);
+   color:var(--white);
+   border-radius:8px;
+   text-decoration:none;
+   font-weight:600;
+}
+
+.link-btn:hover{
+   background:var(--yellow);
+   color:var(--dark);
+   text-decoration:none;
+}
+
+/* HOME */
+
+.home{
+   min-height:100vh;
+   display:flex;
+   align-items:center;
+   background:
+   linear-gradient(rgba(15,23,42,.8),rgba(15,23,42,.8)),
+   url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1400&auto=format&fit=crop');
+   background-size:cover;
+   background-position:center;
+}
+
+.home .content h3{
+   color:white;
+   font-size:4rem;
+   font-weight:bold;
+   margin-bottom:20px;
+}
+
+.home .content p{
+   color:#e2e8f0;
+   font-size:1.2rem;
+   line-height:1.8;
+   margin-bottom:30px;
+   max-width:650px;
+}
+
+/* HEADING */
+
+.heading{
+   text-align:center;
+   font-size:3rem;
+   color:var(--dark);
+   margin-bottom:60px;
+   font-weight:bold;
+}
+
+.heading::after{
+   content:'';
+   display:block;
+   width:80px;
+   height:4px;
+   background:var(--main);
+   margin:15px auto;
+   border-radius:20px;
+}
+
+/* ABOUT */
+
+.about img{
+   border-radius:20px;
+}
+
+.about span{
+   color:var(--main);
+   font-weight:bold;
+   text-transform:uppercase;
+}
+
+.about h3{
+   color:var(--dark);
+   font-size:3rem;
+   margin:15px 0;
+}
+
+.about p{
+   line-height:1.9;
+   font-size:1.1rem;
+}
+
+/* BOXES */
+
+.services .box,
+.process .box,
+.reviews .box,
+.footer .box{
+   background:white;
+   padding:35px 25px;
+   border-radius:20px;
+   text-align:center;
+   box-shadow:0 5px 20px rgba(0,0,0,.08);
+   margin-bottom:30px;
+}
+
+.services .box:hover,
+.process .box:hover,
+.reviews .box:hover{
+   transform:translateY(-10px);
+}
+
+.services .box img,
+.process .box img{
+   height:80px;
+   margin-bottom:20px;
+}
+
+.services .box h3,
+.process .box h3,
+.reviews .box h3{
+   color:var(--dark);
+   margin-top:15px;
+}
+
+/* REVIEWS */
+
+.reviews .box img{
+   width:90px;
+   height:90px;
+   border-radius:50%;
+   margin-bottom:20px;
+}
+
+.stars{
+   margin:15px 0;
+}
+
+.stars i{
+   color:var(--yellow);
+}
+
+/* CONTACT */
+
+.contact form{
+   max-width:700px;
+   margin:auto;
+   background:white;
+   padding:40px;
+   border-radius:20px;
+   box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.contact form span{
+   display:block;
+   margin-bottom:10px;
+   color:var(--dark);
+   font-weight:600;
+}
+
+.contact .box{
+   width:100%;
+   padding:15px;
+   border:1px solid #ddd;
+   border-radius:10px;
+   margin-bottom:20px;
+}
+
+.contact .box:focus{
+   border-color:var(--main);
+   outline:none;
+}
+
+/* FOOTER */
+
+.footer{
+   background:var(--dark);
+   color:white;
+}
+
+.footer .box{
+   background:#1e293b;
+}
+
+.footer .box h3{
+   color:var(--main);
+   margin:15px 0;
+}
+
+.footer .box p{
+   color:#cbd5e1;
+}
+
+.footer .box i{
+   font-size:2rem;
+   color:var(--yellow);
+}
+
+.credit{
+   text-align:center;
+   margin-top:40px;
+   color:#cbd5e1;
+}
+
+.credit span{
+   color:var(--main);
+   font-weight:bold;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+   .home .content h3{
+      font-size:2.5rem;
+   }
+
+   .heading{
+      font-size:2rem;
+   }
+
+   .about h3{
+      font-size:2rem;
+   }
+
+}
+
+   </style>
+
+</head>
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+   <div class="container">
+
+      <div class="row align-items-center justify-content-between">
+
+         <a href="#" class="logo">Techno<span>Dental</span></a>
+
+         <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+         </nav>
+
+         <a href="#contact" class="link-btn">Book Appointment</a>
+
+      </div>
+
+   </div>
+
+</header>
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+   <div class="container">
+
+      <div class="content">
+
+         <h3>Brighten Your Smile With Confidence</h3>
+
+         <p>
+            Welcome to Techno Dental Care. We provide advanced dental treatments, smile correction, root canal services, and modern dental implants.
+         </p>
+
+         <a href="#contact" class="link-btn">Get Started</a>
+
+      </div>
+
+   </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+   <div class="container">
+
+      <div class="row align-items-center">
+
+         <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1200&auto=format&fit=crop" class="w-100">
+         </div>
+
+         <div class="col-md-6">
+
+            <span>About Us</span>
+
+            <h3>Professional Dental Care Services</h3>
+
+            <p>
+               Techno Dental Care offers modern and painless dental treatments with experienced doctors and advanced medical equipment.
+            </p>
+
+            <a href="#contact" class="link-btn">Learn More</a>
+
+         </div>
+
+      </div>
+
+   </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+   <h1 class="heading">Our Services</h1>
+
+   <div class="container">
+
+      <div class="row">
+
+         <div class="col-md-4">
+            <div class="box">
+               <img src="images/icon-1.svg">
+               <h3>Teeth Alignment</h3>
+            </div>
+         </div>
+
+         <div class="col-md-4">
+            <div class="box">
+               <img src="images/icon-2.svg">
+               <h3>Smile Designing</h3>
+            </div>
+         </div>
+
+         <div class="col-md-4">
+            <div class="box">
+               <img src="images/icon-3.svg">
+               <h3>Oral Hygiene</h3>
+            </div>
+         </div>
+
+         <div class="col-md-4">
+            <div class="box">
+               <img src="images/icon-4.svg">
+               <h3>Root Canal</h3>
+            </div>
+         </div>
+
+         <div class="col-md-4">
+            <div class="box">
+               <img src="images/icon-5.svg">
+               <h3>Dental Consultation</h3>
+            </div>
+         </div>
+
+         <div class="col-md-4">
+            <div class="box">
+               <img src="images/icon-6.svg">
+               <h3>Cavity Treatment</h3>
+            </div>
+         </div>
+
+      </div>
+
+   </div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="process">
+
+   <h1 class="heading">Treatment Process</h1>
+
+   <div class="container">
+
+      <div class="row">
+
+         <div class="col-md-4">
+            <div class="box">
+               <img src="images/process-1.png">
+               <h3>Cosmetic Dentistry</h3>
+               <p>Advanced smile correction and whitening treatment.</p>
+            </div>
+         </div>
+
+         <div class="col-md-4">
+            <div class="box">
+               <img src="images/process-2.png">
+               <h3>Children Dental Care</h3>
+               <p>Safe and painless dental care for children.</p>
+            </div>
+         </div>
+
+         <div class="col-md-4">
+            <div class="box">
+               <img src="images/process-3.png">
+               <h3>Dental Implants</h3>
+               <p>Modern implants with natural and comfortable fit.</p>
+            </div>
+         </div>
+
+      </div>
+
+   </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews" id="reviews">
+
+   <h1 class="heading">Patient Reviews</h1>
+
+   <div class="container">
+
+      <div class="row">
+
+         <div class="col-md-4">
+            <div class="box">
+
+               <img src="https://randomuser.me/api/portraits/men/32.jpg">
+
+               <p>
+                  Excellent treatment and friendly doctors. Highly recommended.
+               </p>
+
+               <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+               </div>
+
+               <h3>Rahul Kumar</h3>
+
+            </div>
+         </div>
+
+         <div class="col-md-4">
+            <div class="box">
+
+               <img src="https://randomuser.me/api/portraits/women/44.jpg">
+
+               <p>
+                  Very professional service with modern equipment and caring staff.
+               </p>
+
+               <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+               </div>
+
+               <h3>Ananya Sharma</h3>
+
+            </div>
+         </div>
+
+         <div class="col-md-4">
+            <div class="box">
+
+               <img src="https://randomuser.me/api/portraits/men/12.jpg">
+
+               <p>
+                  Best dental clinic experience with affordable treatment.
+               </p>
+
+               <div class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+               </div>
+
+               <h3>David Joseph</h3>
+
+            </div>
+         </div>
+
+      </div>
+
+   </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+   <h1 class="heading">Book Appointment</h1>
+
+   <form>
+
+      <span>Enter your name :</span>
+      <input type="text" class="box" placeholder="Enter your name">
+
+      <span>Enter your email :</span>
+      <input type="email" class="box" placeholder="Enter your email">
+
+      <span>Enter your number :</span>
+      <input type="number" class="box" placeholder="Enter your number">
+
+      <span>Select appointment date :</span>
+      <input type="datetime-local" class="box">
+
+      <input type="submit" value="Book Now" class="link-btn">
+
+   </form>
+
+</section>
+
+<!-- FOOTER -->
+
+<section class="footer">
+
+   <div class="container">
+
+      <div class="row">
+
+         <div class="col-md-3">
+            <div class="box">
+               <i class="fas fa-phone"></i>
+               <h3>Phone</h3>
+               <p>+91 9876543210</p>
+            </div>
+         </div>
+
+         <div class="col-md-3">
+            <div class="box">
+               <i class="fas fa-map-marker-alt"></i>
+               <h3>Address</h3>
+               <p>Erode, Tamil Nadu</p>
+            </div>
+         </div>
+
+         <div class="col-md-3">
+            <div class="box">
+               <i class="fas fa-clock"></i>
+               <h3>Opening Hours</h3>
+               <p>09:00am to 08:00pm</p>
+            </div>
+         </div>
+
+         <div class="col-md-3">
+            <div class="box">
+               <i class="fas fa-envelope"></i>
+               <h3>Email</h3>
+               <p>technodental@gmail.com</p>
+            </div>
+         </div>
+
+      </div>
+
+      <div class="credit">
+         © 2026 <span>Techno Dental Care</span> | All Rights Reserved
+      </div>
+
+   </div>
+
+</section>
+
+</body>
+</html>
